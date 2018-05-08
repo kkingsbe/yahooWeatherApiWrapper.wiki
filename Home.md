@@ -51,3 +51,5 @@ Returns a string containing today's sunset time.
 ### humidity(location)
 ### pressure(location)
 ### visibility(location)
+### sunset(location)
+### sunrise(location)
