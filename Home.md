@@ -54,3 +54,4 @@ Returns a string containing today's sunset time.
 ### visibility(location)
 ### sunset(location)
 ### sunrise(location)
+### getUnits(location)
