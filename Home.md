@@ -33,12 +33,12 @@ Returns an integer representing the humidity for a given location.
 Returns an integer representing the visibility in miles for a given location.
 
 ## List of all methods:
-condition(day,location)
-high(day,location)
-low(day,location)
-windspeed(location)
-windDirection(location)
-windChill(location)
-humidity(location)
-pressure(location)
-visibility(location)
+condition(day,location);
+high(day,location);
+low(day,location);
+windspeed(location);
+windDirection(location);
+windChill(location);
+humidity(location);
+pressure(location);
+visibility(location);
