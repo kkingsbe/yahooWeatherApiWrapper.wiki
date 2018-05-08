@@ -42,6 +42,7 @@ Returns a string containing today's sunrise time.
 Returns a string containing today's sunset time.
 
 ## List of all methods:
+### currentTemp(location)
 ### condition(day,location)
 ### high(day,location)
 ### low(day,location)
