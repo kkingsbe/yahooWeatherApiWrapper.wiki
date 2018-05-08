@@ -22,3 +22,12 @@ Returns an integer representing the windchill for a given location. Possible ret
 
 ## Atmosphere Methods:
 All of the atmosphere methods require a string location as an argument (ex: "Seattle, Washington").
+
+### humidity(location):
+Returns an integer representing the humidity for a given location.
+
+### pressure(location):
+Returns an integer representing the humidity for a given location.
+
+### visibility(location):
+Returns an integer representing the visibility in miles for a given location.
