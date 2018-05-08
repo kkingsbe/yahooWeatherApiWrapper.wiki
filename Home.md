@@ -32,6 +32,15 @@ Returns an integer representing the humidity for a given location.
 ### visibility(location):
 Returns an integer representing the visibility in miles for a given location.
 
+## Astronomy Methods:
+All of the astronomy methods require a string location as an argument (ex: "Seattle, Washington")
+
+### sunrise(location):
+Returns a string containing today's sunrise time.
+
+### sunset(location):
+Returns a string containing today's sunset time.
+
 ## List of all methods:
 ### condition(day,location)
 ### high(day,location)
